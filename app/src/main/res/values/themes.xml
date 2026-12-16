@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.DeadlinePlanner" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#6A00FF</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+    </style>
+</resources>
